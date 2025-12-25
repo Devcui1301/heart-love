@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trái Tim 3D - Tình Yêu Của Anh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Image -->
+    <div class="background-image"></div>
+    
+    <!-- Canvas for 3D Heart -->
+    <div id="canvas-container"></div>
+    
+    <!-- Bubble particles container -->
+    <div id="bubbles-container"></div>
+    
+    <!-- Button at bottom center -->
+    <button id="special-button" class="special-button">
+        <span class="button-text">Click vào đây em yêu ❤️</span>
+        <span class="button-sparkle">✨</span>
+    </button>
+    
+    <!-- Explosion overlay (hidden initially) -->
+    <div id="explosion-overlay" class="explosion-overlay hidden">
+        <div class="explosion-image-container">
+            <img src="images.jpeg" alt="Special Image" class="explosion-image">
+        </div>
+        <div class="explosion-text">
+            <h1 class="bouncy-text">Anh Yêu Em!</h1>
+            <p class="bouncy-text-delay">Mãi Mãi ❤️</p>
+        </div>
+    </div>
+    
+    <!-- Three.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
